@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>CSS Variables</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <nav class="nav__bar">
+                <a href="" class="logo">
+                    <img src="./images/logo.png" alt="">
+                    EVARUGS
+                </a>
+
+                <ul class="list">
+                    <li><a href="#feedback" class="list__link">отзывы</a></li>
+                    <li><a href="#eva" class="list__link">что это?</a></li>
+                    <li><a href="" class="list__link">контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__info">
+                <div class="header__left">
+                    <h1 class="title">
+                        Инновационные коврики
+                        для автомобиля
+                    </h1>
+                    <button class="btn" id="openModal">ЗАКАЗАТЬ</button>
+                </div>
+
+                <img src="./images/header__img.png" alt="">
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="eva" id="eva">
+                <h2 class="eva__title">Что такое <span>EVA</span> коврики?</h2>
+
+                <div class="products">
+                    <div class="card">
+                        <img src="./images/card1.png" alt="">
+                        <div class="card__info">
+                            <h3>МАТЕРИАЛ</h3>
+                            <p>Коврики EVA всесезонные и отличаются уникальной поверхностью материала с ячейками
+                                ромбовидной формы. Из-за чего вода не проливается при изъятии ковра и не плещется при
+                                езде. Коврики воду не пропускают.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="./images/tormoz.png" alt="">
+                        <div class="card__info">
+                            <h3>ОТЛИЧИЯ</h3>
+                            <p>Резиновые коврики загибаются и лезут на педали. EVA коврики такого не допустят!
+                                Специальные липучки держат его в одном положении. При желании, для водителя
+                                устанавливается подпятник из рельефного алюминия.</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img src="./images/color.png" alt="">
+                        <div class="card__info">
+                            <h3>РАСЦВЕТКА</h3>
+                            <p>Автомобильные коврики EVA можно заказать и в индивидуальных размерах и в разных цветах,
+                                которые комбинируется на выбор покупателя с такими же цветами окантовочной
+                                полипропиленовой ременной ленты.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+        <section class="feedback" id="feedback">
+            <div class="container feedback__info">
+                <div class="f__card">
+                    <img src="./images/feedback.png" alt="">
+                    <p>
+                        Покупала у ребят коврики для Хундай солярис в подарок молодому человеку. Все очень понравилось.
+                        Буду советовать только вас.
+                    </p>
+                </div>
+                <div class="f__card">
+                    <img src="./images/feedback.png" alt="">
+                    <p>
+                        Покупала у ребят коврики для Хундай солярис в подарок молодому человеку. Все очень понравилось.
+                        Буду советовать только вас.
+                    </p>
+                </div>
+                <div class="f__card">
+                    <img src="./images/feedback.png" alt="">
+                    <p>
+                        Покупала у ребят коврики для Хундай солярис в подарок молодому человеку. Все очень понравилось.
+                        Буду советовать только вас.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__info">
+                <div class="footer__card">
+                    <h2>
+                        МЫ В СОЦИАЛЬНЫХ СЕТЯХ
+                    </h2>
+                    <a href="" class="icon"><img src="./images/insta.png" alt=""></a>
+                </div>
+                <div class="footer__card">
+                    <h2>
+                        КОНТАКТНЫЕ ТЕЛЕФОНЫ
+                    </h2>
+                    <a href="tel:+375 29 292-29-29" class="icon">+375 29 292-29-29 (VEL)</a>
+                    <a href="tel:+375 33 333-33-33">+375 33 333-33-33 (МТС)</a>
+                </div>
+                <div class="footer__card">
+                    <h2>
+                        О НАС
+                    </h2>
+                    <p>Индивидуальное изготовление <br> EVA ковриков для вашего автом</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+<div class="modal" id="orderModal">
+  <div class="modal__content">
+    <h2 class="modal__title">ФОРМА ЗАЯВКИ</h2>
+
+    <div class="modal__form">
+      <input type="text" placeholder="Ваше имя">
+      <input type="email" placeholder="Ваш e-mail">
+      <textarea placeholder="Ваше сообщение (марка автомобиля, цвет ковриков, номер телефона)"></textarea>
+
+      <button class="btn modal__btn">отправить</button>
+    </div>
+
+    <span class="modal__close" id="closeModal">✕</span>
+  </div>
+</div>
+
+<script>
+const modal = document.getElementById('orderModal')
+const openBtn = document.getElementById('openModal')
+const closeBtn = document.getElementById('closeModal')
+
+openBtn.onclick = () => {
+  modal.classList.add('active')
+}
+
+closeBtn.onclick = () => {
+  modal.classList.remove('active')
+}
+
+modal.onclick = (e) => {
+  if (e.target === modal) {
+    modal.classList.remove('active')
+  }
+}
+</script>
+
+</body>
+
+</html>
